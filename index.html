@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water & Hydrogen Bonding Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-header">
+            <h1>Properties of Water and Hydrogen Bonding Quiz</h1>
+            <div class="score-display">
+                <span>Score: <strong id="score">0</strong>/<strong id="total">0</strong></span>
+                <span>Progress: <strong id="progress">0</strong>%</span>
+            </div>
+        </div>
+
+        <div id="quiz-container" class="quiz-container">
+            <!-- Quiz will be generated here by JavaScript -->
+        </div>
+
+        <div class="button-container">
+            <button id="prev-btn" class="btn btn-secondary" onclick="previousQuestion()">Previous</button>
+            <button id="next-btn" class="btn btn-primary" onclick="nextQuestion()">Next</button>
+        </div>
+
+        <div id="results" class="results hidden">
+            <h2>Quiz Complete!</h2>
+            <div class="final-score">
+                <p>Your Final Score: <strong id="final-score">0</strong>/<strong id="final-total">0</strong></p>
+                <p>Percentage: <strong id="percentage">0</strong>%</p>
+            </div>
+            <div id="review-container" class="review-container">
+                <!-- Review answers will be shown here -->
+            </div>
+            <button class="btn btn-primary" onclick="restartQuiz()">Retake Quiz</button>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
